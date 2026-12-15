@@ -42,7 +42,7 @@
 | Smart Road Intelligence | AI-powered pothole detection system |
 | IPL Intelligence Lab | IPL data analytics and prediction |
 | AI Career Recommendation System | AI-based career recommendation |
-| Customer Shopping Behavior | SQL-based customer analytics |
+
 
 ### 🤝 Connect With Me
 
